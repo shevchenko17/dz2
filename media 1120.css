@@ -1,0 +1,133 @@
+@media(min-width:1120px )
+{
+    .header{
+        display: none;
+    }
+
+    .high-resolution{
+        display: flex;
+      }
+
+      #tab_noactiv{
+        display: flex;
+      }
+      
+
+
+      .tabs-buttons{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+
+.review-button-wrap{
+    flex-basis: 100%;
+    padding-left: 56px;
+    border: none;
+    background: none;
+ 
+}
+.review-butt{
+ 
+border: 2px solid #ffffff;
+border-color: #f8f8f8;
+background: none; 
+color: grey; 
+font-weight: 500; 
+font-family: TT Lakes; 
+white-space: nowrap; 
+font-size: 16px; 
+line-height: 24px;
+letter-spacing: -0.2px; 
+cursor: pointer; 
+}
+
+.main_h1{
+   position: relative;
+   display: flex;
+   align-items: center;
+   padding-top:42px;
+   margin-bottom: 8px;
+   width:100%;
+   margin-left: auto;
+   margin-right: auto;
+   box-sizing: border-box;
+}
+
+
+.repair-copy{
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: none;
+}
+
+.h1{
+    font-size: 24px;
+    margin: 0;
+    margin-right: 450px;
+}
+
+
+
+.high-resolution{
+    display: flex;
+    align-items: center;
+    margin-right: 40px;
+}
+
+.repair-block{
+    display: flex;
+    align-items: center;
+    margin-right: 32px;
+}
+
+.status-block{
+    display: flex;
+    align-items: center;
+    margin-right: 32px;
+}
+
+
+.a{
+    display: flex;
+    margin-right: 8px;
+    font-size: 16px; 
+line-height: 24px;
+letter-spacing: -0.2px; 
+cursor: pointer; 
+}
+
+.checkstatus-copy{
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: none;
+}
+
+.text1{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: 96%;
+  
+  }
+
+  .text2{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: 96%;
+  }
+  .text-P{
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0.2px;
+    font-weight: 400;
+    font-family:'TT Lakes' ;
+  }
+  
+
+
+}
